@@ -1,0 +1,15 @@
+# A deliberately stale 2023-era stack (sample data, do not install as-is)
+Flask==2.2.3
+Jinja2==3.1.2
+Werkzeug==2.2.3
+fastapi==0.95.0
+starlette==0.26.1
+pydantic==1.10.13
+SQLAlchemy==1.4.46
+requests==2.28.2
+urllib3==1.26.14
+cryptography==39.0.1
+Pillow==9.4.0
+PyYAML==6.0
+uvicorn==0.21.1
+python-multipart==0.0.6
