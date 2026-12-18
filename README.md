@@ -38,7 +38,9 @@ gen_ai.request → gen_ai.chat (provider).
 pip install -e ".[test]" && pytest -q          # offline, mock LLM
 pip install -e ".[agent]"                       # + google-genai, sentry-sdk
 
-export GEMINI_API_KEY=...   # free key from Google AI Studio
+export LLM_PROVIDER=openrouter
+export OPENROUTER_API_KEY=...
+export OPENROUTER_MODEL=nvidia/nemotron-3.5-lightning:free
 export SENTRY_DSN=...       # free Sentry Developer plan, Python project
 
 dependency-doctor examples/requirements-old.txt --mode naive --json-stats
