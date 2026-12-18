@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dependency-doctor"
+version = "0.1.0"
+description = "AI agent that triages stale Python requirements, traced with Sentry Agent Tracing"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+agent = ["openai>=1.0", "google-genai>=1.0", "sentry-sdk>=2.0"]
+test = ["pytest>=8.0"]
+
+[project.scripts]
+dependency-doctor = "dependency_doctor.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["dependency_doctor*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
